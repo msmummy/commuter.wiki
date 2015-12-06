@@ -50,4 +50,8 @@ Traceback (most recent call last):
 subprocess.CalledProcessError: Command '['make', '-j', '6']' returned non-zero exit status 2
 ```
 
-## Solution: Unkown
+## Solution: 
+see link here: https://lists.freebsd.org/pipermail/freebsd-ports/2013-November/087542.html
+
+delete the characters in /ext/mtrace/qemu-doc.texi
+
