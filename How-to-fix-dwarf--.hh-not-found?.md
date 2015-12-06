@@ -49,4 +49,6 @@ subprocess.CalledProcessError: Command '['make', '-j', '48']' returned non-zero 
 
 ```
 
-# Solution: Unkown
+# Solution: 
+
+The problem is in libelfin project. Rolling back to the commit before October 3rd would temporarily fix the problem.
